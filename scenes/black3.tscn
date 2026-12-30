@@ -1,84 +1,12 @@
-[gd_scene load_steps=4 format=3 uid="uid://ddjhvca7e8qyq"]
+[gd_scene format=3 uid="uid://ddjhvca7e8qyq"]
 
 [ext_resource type="Script" uid="uid://cmin2ej3s5bpw" path="res://scenes/black_3.gd" id="1_nlk3i"]
 [ext_resource type="Texture2D" uid="uid://vnm0lklmp3q1" path="res://black.png" id="2_qsa3e"]
 
-[sub_resource type="FontFile" id="FontFile_8siyn"]
-cache/0/16/0/ascent = 0.0
-cache/0/16/0/descent = 0.0
-cache/0/16/0/underline_position = 0.0
-cache/0/16/0/underline_thickness = 0.0
-cache/0/16/0/scale = 1.0
-cache/0/50/0/ascent = 0.0
-cache/0/50/0/descent = 0.0
-cache/0/50/0/underline_position = 0.0
-cache/0/50/0/underline_thickness = 0.0
-cache/0/50/0/scale = 1.0
-cache/0/10/0/ascent = 0.0
-cache/0/10/0/descent = 0.0
-cache/0/10/0/underline_position = 0.0
-cache/0/10/0/underline_thickness = 0.0
-cache/0/10/0/scale = 1.0
-cache/0/20/0/ascent = 0.0
-cache/0/20/0/descent = 0.0
-cache/0/20/0/underline_position = 0.0
-cache/0/20/0/underline_thickness = 0.0
-cache/0/20/0/scale = 1.0
-cache/0/21/0/ascent = 0.0
-cache/0/21/0/descent = 0.0
-cache/0/21/0/underline_position = 0.0
-cache/0/21/0/underline_thickness = 0.0
-cache/0/21/0/scale = 1.0
-cache/0/22/0/ascent = 0.0
-cache/0/22/0/descent = 0.0
-cache/0/22/0/underline_position = 0.0
-cache/0/22/0/underline_thickness = 0.0
-cache/0/22/0/scale = 1.0
-cache/0/23/0/ascent = 0.0
-cache/0/23/0/descent = 0.0
-cache/0/23/0/underline_position = 0.0
-cache/0/23/0/underline_thickness = 0.0
-cache/0/23/0/scale = 1.0
-cache/0/24/0/ascent = 0.0
-cache/0/24/0/descent = 0.0
-cache/0/24/0/underline_position = 0.0
-cache/0/24/0/underline_thickness = 0.0
-cache/0/24/0/scale = 1.0
-cache/0/25/0/ascent = 0.0
-cache/0/25/0/descent = 0.0
-cache/0/25/0/underline_position = 0.0
-cache/0/25/0/underline_thickness = 0.0
-cache/0/25/0/scale = 1.0
-cache/0/26/0/ascent = 0.0
-cache/0/26/0/descent = 0.0
-cache/0/26/0/underline_position = 0.0
-cache/0/26/0/underline_thickness = 0.0
-cache/0/26/0/scale = 1.0
-cache/0/27/0/ascent = 0.0
-cache/0/27/0/descent = 0.0
-cache/0/27/0/underline_position = 0.0
-cache/0/27/0/underline_thickness = 0.0
-cache/0/27/0/scale = 1.0
-cache/0/28/0/ascent = 0.0
-cache/0/28/0/descent = 0.0
-cache/0/28/0/underline_position = 0.0
-cache/0/28/0/underline_thickness = 0.0
-cache/0/28/0/scale = 1.0
-cache/0/29/0/ascent = 0.0
-cache/0/29/0/descent = 0.0
-cache/0/29/0/underline_position = 0.0
-cache/0/29/0/underline_thickness = 0.0
-cache/0/29/0/scale = 1.0
-cache/0/30/0/ascent = 0.0
-cache/0/30/0/descent = 0.0
-cache/0/30/0/underline_position = 0.0
-cache/0/30/0/underline_thickness = 0.0
-cache/0/30/0/scale = 1.0
-
-[node name="Node" type="Node"]
+[node name="Node" type="Node" unique_id=128818290]
 script = ExtResource("1_nlk3i")
 
-[node name="TextureRect" type="TextureRect" parent="."]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1333688162]
 texture_filter = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -87,7 +15,7 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("2_qsa3e")
 
-[node name="ContinueButton" type="Button" parent="TextureRect"]
+[node name="ContinueButton" type="Button" parent="TextureRect" unique_id=572475014]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -105,33 +33,31 @@ theme_override_colors/icon_disabled_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 25
 text = "Continue"
 
-[node name="TextEdit" type="TextEdit" parent="TextureRect"]
+[node name="TextEdit" type="TextEdit" parent="TextureRect" unique_id=707865324]
 z_index = 3
-clip_contents = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -791.0
+offset_left = -820.0
 offset_top = -374.0
-offset_right = 795.0
+offset_right = 820.0
 offset_bottom = 401.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-theme_override_colors/background_color = Color(0, 0, 0, 1)
 theme_override_colors/font_readonly_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = SubResource("FontFile_8siyn")
-theme_override_font_sizes/font_size = 28
+theme_override_colors/background_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 26
 text = "You take the resources back to the ship, and head back to what remains of your cabin. In it, you open the bottle and unroll
 the message inside it. What you see is a map of the island, with an X marked deep into the forest. You recognize where the
 ship ended up, and it doesn't look like a long trip. You think to yourself: \"There must be a reason Varuna sent us here, I need
 to figure out why\". 
 
-You wait for everyone to fall asleep after eating those barely nutricious berries, and head out into the depths of the island.
+You wait for everyone to fall asleep after eating those barely nutritious berries, and head out into the depths of the island.
 You take a lantern with you, along with your knife, gauze and canteen, but you forgot to refill it. 
 
 You follow the path to the X, and end up facing a cave entrance. Hesitant at first, you decide to go in, with your lantern on one

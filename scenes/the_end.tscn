@@ -1,87 +1,13 @@
-[gd_scene load_steps=6 format=3 uid="uid://ctsrh6b3bcmrj"]
+[gd_scene format=3 uid="uid://ctsrh6b3bcmrj"]
 
 [ext_resource type="Script" uid="uid://jeneov6a3bd0" path="res://scenes/the_end.gd" id="1_f5c4s"]
 [ext_resource type="Texture2D" uid="uid://vnm0lklmp3q1" path="res://black.png" id="2_x0gpx"]
 [ext_resource type="Texture2D" uid="uid://dy6b76r2l26jv" path="res://torn_page.png" id="3_tr571"]
 
-[sub_resource type="FontFile" id="FontFile_mafeq"]
-cache/0/30/0/ascent = 0.0
-cache/0/30/0/descent = 0.0
-cache/0/30/0/underline_position = 0.0
-cache/0/30/0/underline_thickness = 0.0
-cache/0/30/0/scale = 1.0
-cache/0/16/0/ascent = 0.0
-cache/0/16/0/descent = 0.0
-cache/0/16/0/underline_position = 0.0
-cache/0/16/0/underline_thickness = 0.0
-cache/0/16/0/scale = 1.0
-cache/0/29/0/ascent = 0.0
-cache/0/29/0/descent = 0.0
-cache/0/29/0/underline_position = 0.0
-cache/0/29/0/underline_thickness = 0.0
-cache/0/29/0/scale = 1.0
-cache/0/28/0/ascent = 0.0
-cache/0/28/0/descent = 0.0
-cache/0/28/0/underline_position = 0.0
-cache/0/28/0/underline_thickness = 0.0
-cache/0/28/0/scale = 1.0
-cache/0/27/0/ascent = 0.0
-cache/0/27/0/descent = 0.0
-cache/0/27/0/underline_position = 0.0
-cache/0/27/0/underline_thickness = 0.0
-cache/0/27/0/scale = 1.0
-cache/0/26/0/ascent = 0.0
-cache/0/26/0/descent = 0.0
-cache/0/26/0/underline_position = 0.0
-cache/0/26/0/underline_thickness = 0.0
-cache/0/26/0/scale = 1.0
-cache/0/25/0/ascent = 0.0
-cache/0/25/0/descent = 0.0
-cache/0/25/0/underline_position = 0.0
-cache/0/25/0/underline_thickness = 0.0
-cache/0/25/0/scale = 1.0
-
-[sub_resource type="FontFile" id="FontFile_x02fk"]
-cache/0/30/0/ascent = 0.0
-cache/0/30/0/descent = 0.0
-cache/0/30/0/underline_position = 0.0
-cache/0/30/0/underline_thickness = 0.0
-cache/0/30/0/scale = 1.0
-cache/0/16/0/ascent = 0.0
-cache/0/16/0/descent = 0.0
-cache/0/16/0/underline_position = 0.0
-cache/0/16/0/underline_thickness = 0.0
-cache/0/16/0/scale = 1.0
-cache/0/29/0/ascent = 0.0
-cache/0/29/0/descent = 0.0
-cache/0/29/0/underline_position = 0.0
-cache/0/29/0/underline_thickness = 0.0
-cache/0/29/0/scale = 1.0
-cache/0/28/0/ascent = 0.0
-cache/0/28/0/descent = 0.0
-cache/0/28/0/underline_position = 0.0
-cache/0/28/0/underline_thickness = 0.0
-cache/0/28/0/scale = 1.0
-cache/0/27/0/ascent = 0.0
-cache/0/27/0/descent = 0.0
-cache/0/27/0/underline_position = 0.0
-cache/0/27/0/underline_thickness = 0.0
-cache/0/27/0/scale = 1.0
-cache/0/26/0/ascent = 0.0
-cache/0/26/0/descent = 0.0
-cache/0/26/0/underline_position = 0.0
-cache/0/26/0/underline_thickness = 0.0
-cache/0/26/0/scale = 1.0
-cache/0/25/0/ascent = 0.0
-cache/0/25/0/descent = 0.0
-cache/0/25/0/underline_position = 0.0
-cache/0/25/0/underline_thickness = 0.0
-cache/0/25/0/scale = 1.0
-
-[node name="Node" type="Node"]
+[node name="Node" type="Node" unique_id=1904378051]
 script = ExtResource("1_f5c4s")
 
-[node name="TextureRect" type="TextureRect" parent="."]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=282978065]
 texture_filter = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -90,7 +16,7 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("2_x0gpx")
 
-[node name="TextureRect2" type="TextureRect" parent="TextureRect"]
+[node name="TextureRect2" type="TextureRect" parent="TextureRect" unique_id=965593593]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -105,14 +31,14 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("3_tr571")
 
-[node name="TextEdit" type="TextEdit" parent="TextureRect/TextureRect2"]
+[node name="TextEdit" type="TextEdit" parent="TextureRect/TextureRect2" unique_id=1112595044]
 layout_mode = 0
 offset_left = 95.0
 offset_top = 109.0
 offset_right = 352.0
 offset_bottom = 253.0
-theme_override_colors/background_color = Color(0.913725, 0.878431, 0.768627, 1)
 theme_override_colors/font_readonly_color = Color(0, 0, 0, 1)
+theme_override_colors/background_color = Color(0.913725, 0.878431, 0.768627, 1)
 text = "Varuna's judgement is upon us
 His judgement is unmerciful
 To liberate yourself, you must
@@ -120,7 +46,7 @@ liberate your mind
 "
 editable = false
 
-[node name="EndButton" type="Button" parent="TextureRect"]
+[node name="EndButton" type="Button" parent="TextureRect" unique_id=701708452]
 z_index = 3
 layout_mode = 1
 anchors_preset = 3
@@ -139,7 +65,7 @@ theme_override_colors/icon_disabled_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 25
 text = "End"
 
-[node name="TextEdit2" type="TextEdit" parent="TextureRect"]
+[node name="TextEdit2" type="TextEdit" parent="TextureRect" unique_id=681591955]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -152,16 +78,15 @@ offset_right = 708.0
 offset_bottom = -166.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_colors/background_color = Color(0, 0, 0, 1)
 theme_override_colors/font_readonly_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = SubResource("FontFile_mafeq")
+theme_override_colors/background_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 26
 text = "After drinking from the canteen, you head back to the ship. You find some pages that describe Varuna encounters
 and a torn page that fits perfectly into one of those pages. In the stories described here, Varuna often appears in
 your dreams, and asks of you to help him prevent regretful fates. But, the torn page adds:"
 editable = false
 
-[node name="TextEdit3" type="TextEdit" parent="TextureRect"]
+[node name="TextEdit3" type="TextEdit" parent="TextureRect" unique_id=576731491]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -174,12 +99,11 @@ offset_right = 708.0
 offset_bottom = 322.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_colors/background_color = Color(0, 0, 0, 1)
 theme_override_colors/font_readonly_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = SubResource("FontFile_x02fk")
+theme_override_colors/background_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 26
 text = "You suddenly realize that Varuna hasn't prevented the sinking of your ship at all. You thought you were an honest,
-reputable man. But Varuna has passed moral judgement on to you anyways. You feel decieved, and your beliefs 
+reputable man. But Varuna has passed moral judgement on to you anyways. You feel deceived, and your beliefs 
 are falling apart as you feel a conflict between anger and dread. Has anyone ever escaped Varuna's judgement?
 Luckily, the torn page might have the answer."
 editable = false

@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://dlpx82dxpq248"]
+[gd_scene format=3 uid="uid://dlpx82dxpq248"]
 
 [ext_resource type="Script" uid="uid://dc8ndhiyhkwrm" path="res://scenes/ship.gd" id="1_r5gdc"]
 [ext_resource type="Texture2D" uid="uid://wipvmynqx6bo" path="res://ship.png" id="2_886ph"]
@@ -7,12 +7,12 @@
 [ext_resource type="PackedScene" uid="uid://kjx0afxv3kki" path="res://scenes/bandage.tscn" id="6_7daow"]
 [ext_resource type="PackedScene" uid="uid://2uj43mednrup" path="res://scenes/canteen.tscn" id="6_ls7tr"]
 
-[node name="Node" type="Node"]
+[node name="Node" type="Node" unique_id=697336200]
 script = ExtResource("1_r5gdc")
 
-[node name="UI" type="CanvasLayer" parent="."]
+[node name="UI" type="CanvasLayer" parent="." unique_id=1735031820]
 
-[node name="TextureRect" type="TextureRect" parent="UI"]
+[node name="TextureRect" type="TextureRect" parent="UI" unique_id=620947142]
 z_index = -1
 anchors_preset = 15
 anchor_right = 1.0
@@ -22,22 +22,22 @@ grow_vertical = 2
 texture = ExtResource("2_886ph")
 expand_mode = 3
 
-[node name="Area2D" parent="UI/TextureRect" instance=ExtResource("6_7daow")]
+[node name="Area2D" parent="UI/TextureRect" unique_id=548792509 instance=ExtResource("6_7daow")]
 position = Vector2(534, 447)
 scale = Vector2(0.7, 0.7)
 
-[node name="Area2D2" parent="UI/TextureRect" instance=ExtResource("4_lbla7")]
+[node name="Area2D2" parent="UI/TextureRect" unique_id=1411555961 instance=ExtResource("4_lbla7")]
 position = Vector2(980, 207)
 scale = Vector2(0.6, 0.6)
 
-[node name="Area2D3" parent="UI/TextureRect" instance=ExtResource("5_btbek")]
+[node name="Area2D3" parent="UI/TextureRect" unique_id=1592605381 instance=ExtResource("5_btbek")]
 position = Vector2(318, 432)
 
-[node name="Area2D4" parent="UI/TextureRect" instance=ExtResource("6_ls7tr")]
+[node name="Area2D4" parent="UI/TextureRect" unique_id=1362254568 instance=ExtResource("6_ls7tr")]
 position = Vector2(773, 256)
 scale = Vector2(0.05, 0.05)
 
-[node name="CollectedLabel" type="Label" parent="UI"]
+[node name="CollectedLabel" type="Label" parent="UI" unique_id=1966547924]
 offset_left = 695.0
 offset_right = 1507.0
 offset_bottom = 91.0
@@ -45,7 +45,7 @@ theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 
-[node name="MessageLabel" type="Label" parent="UI"]
+[node name="MessageLabel" type="Label" parent="UI" unique_id=1894752624]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -61,7 +61,7 @@ theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 
-[node name="TimerLabel" type="Label" parent="UI"]
+[node name="TimerLabel" type="Label" parent="UI" unique_id=2084842654]
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
@@ -76,8 +76,8 @@ theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_shadow_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1666603492]
 position = Vector2(561, 305)
 scale = Vector2(1.5, 1.5)
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=1605134468]
