@@ -67,7 +67,7 @@ feel the anger of your fellow crewmates, you volunteer to go explore the island 
 First, you are to recover some valuable objects from the cargo hold below deck. This includes:
 Canteen, Knife, Gauze and Book
 
-Time is of the essence, so you will have only 30 seconds to find these items!"
+Time is of the essence, so you will have only 35 seconds to find these items!"
 editable = false
 
 [node name="TextEdit" type="TextEdit" parent="TextureRect" unique_id=1702176448]
